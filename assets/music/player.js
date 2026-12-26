@@ -5,6 +5,7 @@
 
   // Edition, transcription and instrument credits are in /assets/music/credits.txt.
   const tracks = [
+    ["tchaikovsky-pas-de-deux", "Чайковский — «Щелкунчик». Па-де-де, Andante maestoso", "Tchaikovsky — The Nutcracker. Pas de deux, Andante maestoso"],
     ["rachmaninoff-prelude", "Рахманинов — Прелюдия до-диез минор, соч. 3 № 2", "Rachmaninoff — Prelude in C-sharp minor, Op. 3 No. 2"],
     ["tchaikovsky-february", "Чайковский — Февраль. Масленица", "Tchaikovsky — February. Carnival"],
     ["rimsky-korsakov-impromptu", "Римский-Корсаков — Экспромт, соч. 11 № 1", "Rimsky-Korsakov — Impromptu, Op. 11 No. 1"],
@@ -18,7 +19,7 @@
   ];
   const en = document.documentElement.lang === 'en';
   const mutedKey = 'music.muted';
-  const positionKey = 'music.position';
+  const positionKey = 'music.position.v2';
   const audio = new Audio();
   audio.preload = 'none';
   audio.volume = 0.55;

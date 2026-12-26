@@ -1,24 +1,32 @@
 Гранд-пиано / Grand Piano
 
-Piano rendering with new timing, dynamics and reverb. Audio licensed under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Tracks 02–11. Piano rendering with new timing, dynamics and reverb. Audio licensed under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 Salamander Grand Piano V2, Alexander Holm, https://github.com/Tonejs/audio/tree/master/salamander (https://creativecommons.org/licenses/by/3.0/).
 
-01. Rachmaninoff — Prelude in C-sharp minor, Op. 3 No. 2. Bosworth & Co., 1896 / Universal Edition, 1910. Mutopia Project, Petro Kostandy, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2033 (https://creativecommons.org/licenses/by-sa/4.0/).
+01. P. I. Tchaikovsky — The Nutcracker, Op. 71, Act II, No. 14, Pas de deux. Andante maestoso.
+Virtual orchestral arrangement and performance, with reduced parts and new timing, dynamics and room acoustics.
+Sources: P. Jurgenson, Moscow, 1892, full score, plate 17668, and S. Taneyev's piano reduction, plate 17669.
+https://imslp.org/wiki/Special:ImagefromIndex/03572
+https://imslp.org/wiki/Special:ImagefromIndex/30803
+Instrument samples: Versilian Studios Chamber Orchestra 2, Community Edition (CC0), https://github.com/sgossner/VSCO-2-CE
+Audio licensed under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 
-02. Tchaikovsky — February. Carnival. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1398 (public domain).
+02. Rachmaninoff — Prelude in C-sharp minor, Op. 3 No. 2. Bosworth & Co., 1896 / Universal Edition, 1910. Mutopia Project, Petro Kostandy, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2033 (https://creativecommons.org/licenses/by-sa/4.0/).
 
-03. Rimsky-Korsakov — Impromptu, Op. 11 No. 1. M. P. Belaïeff, Leipzig, 1890. Mutopia Project, Thomas Amthor, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1382 (https://creativecommons.org/licenses/by-sa/3.0/).
+03. Tchaikovsky — February. Carnival. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1398 (public domain).
 
-04. Grieg — In the Hall of the Mountain King. The University Society, 1918. Mutopia Project, Coyau, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888 (public domain).
+04. Rimsky-Korsakov — Impromptu, Op. 11 No. 1. M. P. Belaïeff, Leipzig, 1890. Mutopia Project, Thomas Amthor, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1382 (https://creativecommons.org/licenses/by-sa/3.0/).
 
-05. Tchaikovsky — January. At the Fireside. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1171 (public domain).
+05. Grieg — In the Hall of the Mountain King. The University Society, 1918. Mutopia Project, Coyau, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888 (public domain).
 
-06. Beethoven — Pathétique Sonata, I. Grave – Allegro. G. Schirmer, 1894 / Berners, 1908. Mutopia Project, Chris Sawer, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=299 (public domain).
+06. Tchaikovsky — January. At the Fireside. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1171 (public domain).
 
-07. Scriabin — Prelude, Op. 16 No. 1. M. P. Belaïeff, Leipzig, 1897. Mutopia Project, Philippe Hézaine, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=759 (https://creativecommons.org/licenses/by-sa/2.5/).
+07. Beethoven — Pathétique Sonata, I. Grave – Allegro. G. Schirmer, 1894 / Berners, 1908. Mutopia Project, Chris Sawer, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=299 (public domain).
 
-08. Tchaikovsky — August. The Harvest. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=803 (public domain).
+08. Scriabin — Prelude, Op. 16 No. 1. M. P. Belaïeff, Leipzig, 1897. Mutopia Project, Philippe Hézaine, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=759 (https://creativecommons.org/licenses/by-sa/2.5/).
 
-09. Beethoven — Pathétique Sonata, II. Adagio cantabile. Berners, 1908 / Peters, 1910. Mutopia Project, Chris Sawer, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295 (public domain).
+09. Tchaikovsky — August. The Harvest. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=803 (public domain).
 
-10. Mussorgsky — Night on Bald Mountain. K. Chernov, V. Bessel & Co., plate 2722, reprinted Muzgiz 1924. Mutopia Project, Robert Clausecker, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1892 (https://creativecommons.org/licenses/by/3.0/).
+10. Beethoven — Pathétique Sonata, II. Adagio cantabile. Berners, 1908 / Peters, 1910. Mutopia Project, Chris Sawer, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295 (public domain).
+
+11. Mussorgsky — Night on Bald Mountain. K. Chernov, V. Bessel & Co., plate 2722, reprinted Muzgiz 1924. Mutopia Project, Robert Clausecker, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1892 (https://creativecommons.org/licenses/by/3.0/).
