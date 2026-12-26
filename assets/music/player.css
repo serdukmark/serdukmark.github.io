@@ -1,0 +1,20 @@
+.music-toggle {
+  width: 36px;
+  height: 44px;
+  font-size: 21px;
+  padding: 0;
+}
+.music-toggle:not([hidden]) {
+  display: grid;
+  place-items: center;
+}
+.music-toggle[data-playing], .music-toggle:hover {
+  color: var(--accent);
+}
+.music-toggle[data-playing] .icon-mute,
+.music-toggle:not([data-playing]) .icon-volume {
+  display: none;
+}
+@media (max-width: 360px) {
+  .music-toggle { margin-inline: -5px; }
+}

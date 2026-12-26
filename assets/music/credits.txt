@@ -1,0 +1,24 @@
+Гранд-пиано / Grand Piano
+
+Piano rendering with new timing, dynamics and reverb. Audio licensed under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Salamander Grand Piano V2, Alexander Holm, https://github.com/Tonejs/audio/tree/master/salamander (https://creativecommons.org/licenses/by/3.0/).
+
+01. Rachmaninoff — Prelude in C-sharp minor, Op. 3 No. 2. Bosworth & Co., 1896 / Universal Edition, 1910. Mutopia Project, Petro Kostandy, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2033 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+02. Tchaikovsky — February. Carnival. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1398 (public domain).
+
+03. Rimsky-Korsakov — Impromptu, Op. 11 No. 1. M. P. Belaïeff, Leipzig, 1890. Mutopia Project, Thomas Amthor, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1382 (https://creativecommons.org/licenses/by-sa/3.0/).
+
+04. Grieg — In the Hall of the Mountain King. The University Society, 1918. Mutopia Project, Coyau, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888 (public domain).
+
+05. Tchaikovsky — January. At the Fireside. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1171 (public domain).
+
+06. Beethoven — Pathétique Sonata, I. Grave – Allegro. G. Schirmer, 1894 / Berners, 1908. Mutopia Project, Chris Sawer, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=299 (public domain).
+
+07. Scriabin — Prelude, Op. 16 No. 1. M. P. Belaïeff, Leipzig, 1897. Mutopia Project, Philippe Hézaine, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=759 (https://creativecommons.org/licenses/by-sa/2.5/).
+
+08. Tchaikovsky — August. The Harvest. Robert Forberg, Leipzig, 1880. Mutopia Project, Till Rettig, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=803 (public domain).
+
+09. Beethoven — Pathétique Sonata, II. Adagio cantabile. Berners, 1908 / Peters, 1910. Mutopia Project, Chris Sawer, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295 (public domain).
+
+10. Mussorgsky — Night on Bald Mountain. K. Chernov, V. Bessel & Co., plate 2722, reprinted Muzgiz 1924. Mutopia Project, Robert Clausecker, https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1892 (https://creativecommons.org/licenses/by/3.0/).
