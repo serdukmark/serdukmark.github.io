@@ -4,7 +4,7 @@ Tracks 02–11. Piano rendering with new timing, dynamics and reverb. Audio lice
 Salamander Grand Piano V2, Alexander Holm, https://github.com/Tonejs/audio/tree/master/salamander (https://creativecommons.org/licenses/by/3.0/).
 
 01. P. I. Tchaikovsky — The Nutcracker, Op. 71, Act II, No. 14, Pas de deux. Andante maestoso.
-Virtual orchestral arrangement and performance, with reduced parts and new timing, dynamics and room acoustics.
+Virtual orchestral arrangement, second version with expanded low strings and brass, revised phrasing and concert hall acoustics.
 Sources: P. Jurgenson, Moscow, 1892, full score, plate 17668, and S. Taneyev's piano reduction, plate 17669.
 https://imslp.org/wiki/Special:ImagefromIndex/03572
 https://imslp.org/wiki/Special:ImagefromIndex/30803

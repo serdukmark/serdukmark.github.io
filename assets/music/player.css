@@ -1,19 +1,23 @@
 .music-toggle {
   width: 36px;
   height: 44px;
-  font-size: 21px;
+  font-size: 22px;
   padding: 0;
 }
 .music-toggle:not([hidden]) {
   display: grid;
   place-items: center;
 }
-.music-toggle[data-playing], .music-toggle:hover {
+.music-toggle:hover {
   color: var(--accent);
 }
-.music-toggle[data-playing] .icon-mute,
-.music-toggle:not([data-playing]) .icon-volume {
-  display: none;
+.music-toggle[data-playing] .icon-music {
+  color: var(--bg);
+  background: var(--accent);
+  border-radius: 50%;
+  padding: 6px;
+  width: 34px;
+  height: 34px;
 }
 @media (max-width: 360px) {
   .music-toggle { margin-inline: -5px; }
